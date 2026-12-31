@@ -30,6 +30,8 @@ def Add():
             views = int(input("views : "))
             if views >= 0:
                 break
+            else :
+                print('enter positive whole numbers')
         except ValueError:
             print("write the proper value")
     while True:
